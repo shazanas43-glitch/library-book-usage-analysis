@@ -1,0 +1,21 @@
+Book_ID,Book_Name,Category,User_ID,User_Name,Borrow_Date,Return_Date
+B001,The Alchemist,Fiction,U001,Arun,2025-01-05,2025-01-19
+B002,Python Programming,Technology,U002,Priya,2025-01-14,2025-01-28
+B003,Data Science,Technology,U003,Rahul,2025-01-23,2025-02-06
+B004,The Alchemist,Fiction,U004,Anita,2025-02-01,2025-02-15
+B005,Indian History,History,U001,Arun,2025-02-10,2025-02-24
+B006,Python Programming,Technology,U005,Kiran,2025-02-19,2025-03-05
+B007,Rich Dad Poor Dad,Finance,U002,Priya,2025-02-28,2025-03-14
+B008,The Alchemist,Fiction,U003,Rahul,2025-03-09,2025-03-23
+B009,Data Science,Technology,U004,Anita,2025-03-18,2025-04-01
+B010,Indian History,History,U005,Kiran,2025-03-27,2025-04-10
+B011,Python Programming,Technology,U001,Arun,2025-04-05,2025-04-19
+B012,The Alchemist,Fiction,U002,Priya,2025-04-14,2025-04-28
+B013,Rich Dad Poor Dad,Finance,U003,Rahul,2025-04-23,2025-05-07
+B014,Data Science,Technology,U005,Kiran,2025-05-02,2025-05-16
+B015,Indian History,History,U004,Anita,2025-05-11,2025-05-25
+B016,The Alchemist,Fiction,U001,Arun,2025-05-20,2025-06-03
+B017,Python Programming,Technology,U002,Priya,2025-05-29,2025-06-12
+B018,Rich Dad Poor Dad,Finance,U003,Rahul,2025-06-07,2025-06-21
+B019,Data Science,Technology,U004,Anita,2025-06-16,2025-06-30
+B020,The Alchemist,Fiction,U005,Kiran,2025-06-25,2025-07-09
